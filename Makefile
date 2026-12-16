@@ -14,7 +14,8 @@ FILES=${WEB}/groups.html ${WEB}/index.html ${WEB}/imp.css ${WEB}/pygments.css \
       ${WEB}/search-imp-users.html ${WEB}/search-imp-dev.html \
       ${WEB}/old-versions.html ${WEB}/download-anaconda.html \
       ${WEB}/rmf-commits.html ${WEB}/pmi-commits.html \
-      ${WEB}/imp-commits.html ${WEB}/imp-build.html ${WEB}/imp-users.html
+      ${WEB}/imp-commits.html ${WEB}/imp-build.html ${WEB}/imp-users.html \
+      ${WEB}/needauth.html
 
 include ${TOPDIR}/Makefile.include
 
@@ -24,6 +25,9 @@ ${WEB}/get.php: get.php get.php.in IMP.inc header.txt footer.txt
 	@grep -q "</html>" phpout && cp phpout $@ && rm phpout || (echo "Error occurred during production of $@: check phpout for errors"; exit 1)
 
 ${WEB}/imp.css: imp.css
+	cp $< $@
+
+${WEB}/needauth.html: needauth.html
 	cp $< $@
 
 ${WEB}/pygments.css::
