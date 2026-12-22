@@ -6,7 +6,7 @@
 <div id="download">
 
 <h2 class="download_title"><img src="images/anaconda-symbol.svg" alt="Anaconda logo"/>
-IMP 2.25.0 Anaconda Python installer</h2>
+IMP 2.26.0 Anaconda Python installer</h2>
 
 <p>IMP is packaged to use with the
 <a href="https://www.anaconda.com/download/">Anaconda scientific
@@ -22,8 +22,8 @@ line</p>
 <p><tt>conda config --add channels conda-forge</tt><br />
 <tt>conda install imp</tt></p>
 
-<p>We support recent versions of Python 3 (Python 3.10 through to 3.14 on most
-platforms; Python 2 is not supported).
+<p>conda-forge supports recent versions of Python 3 (Python 3.11 through to
+3.15 on most platforms; Python 2 is not supported).</p>
 
 <p>(We no longer provide Anaconda packages for 32-bit Windows, as this
 platform has been dropped upstream. For this platform, use the
@@ -37,10 +37,6 @@ while on Windows
 <a href="https://msdn.microsoft.com/en-us/library/bb524831.aspx">msmpi</a>
 is used instead.</p>
 
-<p>Note that most Anaconda packages only include open-source IMP modules.
-The closed-source <a href="https://integrativemodeling.org/nightly/doc/ref/namespaceIMP_1_1cnmultifit.html">IMP.cnmultifit</a>
-module is not included. If you need this with Anaconda, please
-<a href="contact.html">contact us</a>.</p>
 </div>
 
 <?php

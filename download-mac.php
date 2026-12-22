@@ -6,7 +6,7 @@
 <div id="download">
 
 <h2 class="download_title"><img src="images/apple.svg" alt="Apple logo"/>
-IMP 2.25.0 Mac installer</h2>
+IMP 2.26.0 Mac installer</h2>
 
 <p>
 On the Mac we provide packages using either
@@ -21,8 +21,9 @@ If using Homebrew, you can install IMP by running<br/>
 in the directory containing the script. (Note that Homebrew no longer
 supports Python 2.)</p>
 
-<p>The Homebrew package supports recent macOS releases on both Intel and
-Apple Silicon hardware.</p>
+<p>The Homebrew package supports recent macOS releases on Apple Silicon
+hardware. (It should also work on older Intel Macs, but this is no longer
+supported by the Homebrew team, and will build from source code.)</p>
 
 </div>
 

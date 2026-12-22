@@ -6,6 +6,16 @@
 <div id="news">
 
 <dl class="newslist">
+<dt>Dec 22, 2026</dt>
+
+<dd>The <a href="download.html">IMP 2.26.0 release</a> is a
+<a href="https://github.com/salilab/imp/releases/tag/2.26.0">major update and
+bugfix release</a> that adds a new Binary Binding Mode (BBM) module, extends
+JAX support with restraint fusion and support for periodic boundary conditions,
+allows for PMI runs to be restarted, removes the dependency on the large
+OpenCV library, and fully open sources the cnmultifit module.
+</dd>
+
 <dt>Aug 5, 2026</dt>
 
 <dd>The <a href="download.html">IMP 2.25.0 release</a> is a
