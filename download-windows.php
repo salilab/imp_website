@@ -43,6 +43,13 @@ likewise for the 64-bit version).
 One way to use an IMP Python script is to open it
 in the Python 'IDLE' frontend and hit F5 to run it.</p>
 
+<p>If you want to use a newer version of Python (e.g. 3.15), you will need to
+add a registry key. On 64-bit Windows, open the Registry Editor, find the
+<tt>Software\Python\PythonCore\3.14\PythonPath\IMP-2.26.0</tt> key, and create
+a new key with the same value and the same path except that "3.14" is replaced
+with "3.15". On 32-bit Windows, the procedure is the same except that the key
+is called "3.14-32" (and the new key "3.15-32") instead of "3.14".</p>
+
 <p>These packages are MPI-enabled (but do not <b>require</b> MPI).
 This allows IMP parallel jobs that use the IMP.mpi or IMP.spb modules to
 be run via <tt>mpiexec</tt>. This uses Microsoft MPI, which needs to be
